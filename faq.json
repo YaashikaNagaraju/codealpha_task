@@ -1,0 +1,367 @@
+[
+    {
+        "question": "What courses are offered?",
+        "answer": "Our college offers various undergraduate and postgraduate courses in different fields."
+    },
+    {
+        "question": "What are the college timings?",
+        "answer": "The college operates from 9 AM to 4 PM."
+    },
+    {
+        "question": "Where is the library?",
+        "answer": "The library is located inside the college campus."
+    },
+    {
+        "question": "What facilities are available?",
+        "answer": "Our college provides classrooms, laboratories, library, sports facilities and other student facilities."
+    },
+    {
+        "question": "How can I contact the college?",
+        "answer": "You can contact the administrative office for official college contact details."
+    },
+    {
+        "question": "Is transportation available?",
+        "answer": "Please contact the college administration for transportation information."
+    },
+    {
+        "question": "Is hostel accommodation available?",
+        "answer": "Please contact the hostel office for accommodation details."
+    },
+    {
+        "question": "How can I get admission?",
+        "answer": "You can visit the college admission office or official website to get admission details."
+    },{
+    "question": "What documents are required for admission?",
+    "answer": "Students may need their academic certificates, transfer certificate, ID proof, photographs, and other documents requested by the admission office."
+},
+{
+    "question": "Is there a scholarship facility?",
+    "answer": "Scholarship details are available from the college scholarship office or administration."
+},
+{
+    "question": "Are extracurricular activities available?",
+    "answer": "Yes, students can participate in extracurricular activities, cultural events, and other college programs."
+},
+{
+    "question": "Are sports facilities available?",
+    "answer": "The college provides sports facilities for students. Please contact the sports department for details."
+},
+{
+    "question": "Is there a computer lab?",
+    "answer": "Students can enquire with the college administration about computer lab facilities."
+},
+{
+    "question": "Are laboratories available?",
+    "answer": "The college has laboratory facilities for relevant academic courses."
+},
+{
+    "question": "Is there a canteen in the college?",
+    "answer": "Please contact the college administration for information about canteen facilities."
+},
+{
+    "question": "Does the college have Wi-Fi?",
+    "answer": "Please contact the college office to know about campus Wi-Fi availability."
+},
+{
+    "question": "How can I pay my college fees?",
+    "answer": "Please contact the accounts office for fee payment methods and instructions."
+},
+{
+    "question": "Are installment payments allowed?",
+    "answer": "Please contact the accounts office to enquire about fee installment options."
+},
+{
+    "question": "What is the examination system?",
+    "answer": "Students are evaluated through the examination and assessment system followed by the college and university."
+},
+{
+    "question": "When are examinations conducted?",
+    "answer": "Examination schedules are announced by the college or university."
+},
+{
+    "question": "Is attendance compulsory?",
+    "answer": "Students are expected to follow the attendance requirements set by the college and university."
+},
+{
+    "question": "Are cultural programs conducted?",
+    "answer": "The college may organize cultural programs and student events. Contact the college for the schedule."
+},
+{
+    "question": "Are seminars and workshops conducted?",
+    "answer": "Seminars, workshops, and academic activities may be conducted to support students' learning."
+},
+{
+    "question": "Is placement assistance available?",
+    "answer": "Students can contact the placement cell for information about placement assistance and career opportunities."
+},
+{
+    "question": "Does the college provide internship opportunities?",
+    "answer": "Please contact the placement cell or respective department for information about internship opportunities."
+},
+{
+    "question": "Is there a student counseling facility?",
+    "answer": "Please contact the college administration to enquire about student counseling and support services."
+},
+{
+    "question": "How can I get my college ID card?",
+    "answer": "Students can contact the college office to obtain their college ID card."
+},
+{
+    "question": "Who should I contact for academic queries?",
+    "answer": "You can contact your department office or faculty members for academic queries."
+},
+{
+    "question": "How can I get my certificates?",
+    "answer": "Please contact the college office to request certificates and learn about the required procedure."
+},
+{
+    "question": "Is there a holiday calendar?",
+    "answer": "The college holiday calendar and academic schedule are usually shared by the administration."
+},
+{
+    "question": "Can parents contact the college?",
+    "answer": "Yes, parents can contact the college administration for official enquiries."
+},
+{
+    "question": "Where can I find college announcements?",
+    "answer": "College announcements may be shared through notice boards, official communication, or the college website."
+},
+{
+    "question": "How can I report a problem?",
+    "answer": "You can report a problem to the college office or the appropriate department."
+},{
+    "question": "What is the admission process?",
+    "answer": "You can contact the admission office to learn about the admission process and requirements."
+},
+{
+    "question": "When does admission start?",
+    "answer": "Admission dates are announced by the college. Please contact the admission office for updates."
+},
+{
+    "question": "Is there an entrance examination for admission?",
+    "answer": "Please contact the admission office to know whether an entrance examination is required."
+},
+{
+    "question": "What is the eligibility for admission?",
+    "answer": "Eligibility requirements depend on the course. Please contact the admission office for details."
+},
+{
+    "question": "Can I apply for more than one course?",
+    "answer": "Please contact the admission office to enquire about applying for multiple courses."
+},
+{
+    "question": "Is online admission available?",
+    "answer": "Please check the college website or contact the admission office to know whether online admission is available."
+},
+{
+    "question": "Can I change my course after admission?",
+    "answer": "Please contact the college admission office to enquire about course changes."
+},
+{
+    "question": "Are postgraduate courses available?",
+    "answer": "Please check the list of courses offered by the college or contact the admission office."
+},
+{
+    "question": "Are undergraduate courses available?",
+    "answer": "Please contact the admission office or visit the college website to know about undergraduate courses."
+},
+{
+    "question": "How can I get the course syllabus?",
+    "answer": "You can contact your department or check the official college or university website for the syllabus."
+},{
+    "question": "What is the tuition fee?",
+    "answer": "Please contact the college accounts office for the tuition fee details of your course."
+},
+{
+    "question": "Are there any additional fees?",
+    "answer": "Please contact the accounts office for details about any additional fees."
+},
+{
+    "question": "Is a fee receipt provided?",
+    "answer": "Please contact the accounts office for information about fee receipts."
+},
+{
+    "question": "Can I get a fee refund?",
+    "answer": "Please contact the college accounts office to enquire about the fee refund policy."
+},
+{
+    "question": "Are scholarships available for students?",
+    "answer": "Please contact the scholarship office or college administration for information about scholarships."
+},
+{
+    "question": "How can I apply for a scholarship?",
+    "answer": "You can contact the college scholarship office to learn about scholarship application procedures."
+},
+{
+    "question": "Are government scholarships available?",
+    "answer": "Please contact the scholarship office to know about available government scholarship schemes."
+},
+{
+    "question": "Who should I contact for fee-related problems?",
+    "answer": "You can contact the college accounts office for fee-related problems."
+},
+{
+    "question": "Can I pay fees online?",
+    "answer": "Please contact the accounts office to check whether online fee payment is available."
+},
+{
+    "question": "What is the last date for fee payment?",
+    "answer": "Please check the college notices or contact the accounts office for the fee payment deadline."
+},{
+    "question": "Is there a reading room?",
+    "answer": "Please contact the library staff to enquire about reading room facilities."
+},
+{
+    "question": "Can students borrow library books?",
+    "answer": "Please contact the library staff to know about book borrowing rules."
+},
+{
+    "question": "What are the library working hours?",
+    "answer": "Please contact the library for its working hours."
+},
+{
+    "question": "Are medical facilities available on campus?",
+    "answer": "Please contact the college administration to enquire about campus medical facilities."
+},
+{
+    "question": "Is there a first aid facility?",
+    "answer": "Please contact the college office to know where first aid facilities are available."
+},
+{
+    "question": "Are parking facilities available?",
+    "answer": "Please contact the college administration for information about parking facilities."
+},
+{
+    "question": "Is there a playground?",
+    "answer": "Please contact the college administration to know about playground facilities."
+},
+{
+    "question": "Are drinking water facilities available?",
+    "answer": "Please contact the college administration for information about drinking water facilities."
+},
+{
+    "question": "Are separate restrooms available for students?",
+    "answer": "Please contact the college administration for information about campus restroom facilities."
+},
+{
+    "question": "Is the campus accessible for students with disabilities?",
+    "answer": "Please contact the college administration to enquire about accessibility facilities."
+},{
+    "question": "Are student clubs available?",
+    "answer": "Please contact the college or student activity coordinators to learn about student clubs."
+},
+{
+    "question": "Can students participate in competitions?",
+    "answer": "Students can enquire with their departments about academic, cultural, and other competitions."
+},
+{
+    "question": "Are annual day celebrations conducted?",
+    "answer": "Please check college announcements for information about annual day celebrations."
+},
+{
+    "question": "Are freshers' events conducted?",
+    "answer": "Please contact the college or student coordinators for information about freshers' events."
+},
+{
+    "question": "Are farewell programs conducted?",
+    "answer": "Please check college announcements for information about farewell programs."
+},
+{
+    "question": "Can students join clubs?",
+    "answer": "Please contact the college to learn about available clubs and how to join them."
+},
+{
+    "question": "Are volunteering activities available?",
+    "answer": "Please contact the college to enquire about student volunteering activities."
+},
+{
+    "question": "Are educational trips organized?",
+    "answer": "Please check with your department for information about educational trips."
+},
+{
+    "question": "Are students encouraged to participate in activities?",
+    "answer": "Please contact your department to learn about student participation in college activities."
+},
+{
+    "question": "Where can I find the student notice board?",
+    "answer": "Please ask the college office or your department where student notices are displayed."
+},{
+    "question": "How are internal marks calculated?",
+    "answer": "Please contact your department to learn about the internal assessment and marking system."
+},
+{
+    "question": "How can I check my exam results?",
+    "answer": "You can check your results through the official college or university result portal, if available."
+},
+{
+    "question": "What happens if I fail an examination?",
+    "answer": "Please contact your department to learn about supplementary examinations and the next steps."
+},
+{
+    "question": "Are supplementary examinations conducted?",
+    "answer": "Please contact your department or university for information about supplementary examinations."
+},
+{
+    "question": "Can I apply for revaluation?",
+    "answer": "Please contact your department or examination office to learn about the revaluation process."
+},
+{
+    "question": "How can I get my hall ticket?",
+    "answer": "Please contact your department or examination office for hall ticket information."
+},
+{
+    "question": "Are practical examinations conducted?",
+    "answer": "Practical examinations may be part of courses that require them. Please contact your department for details."
+},
+{
+    "question": "Where can I get previous question papers?",
+    "answer": "You can enquire with your department or library about previous question papers."
+},
+{
+    "question": "Are academic holidays announced?",
+    "answer": "Academic holidays and schedules are announced through official college communication."
+},
+{
+    "question": "Who can help me with my timetable?",
+    "answer": "You can contact your department or class coordinator for timetable information."
+},{
+    "question": "Does the college have a placement cell?",
+    "answer": "Please contact the college to get information about its placement cell."
+},
+{
+    "question": "How can I register for placements?",
+    "answer": "Please contact the placement cell to learn about placement registration."
+},
+{
+    "question": "Are campus interviews conducted?",
+    "answer": "Please contact the placement cell for information about campus interviews."
+},
+{
+    "question": "Can students receive career guidance?",
+    "answer": "Please contact the placement cell or college administration to enquire about career guidance."
+},
+{
+    "question": "Are skill development programs available?",
+    "answer": "Please contact your department or placement cell for information about skill development programs."
+},
+{
+    "question": "Are resume preparation sessions conducted?",
+    "answer": "Please contact the placement cell to enquire about resume preparation sessions."
+},
+{
+    "question": "Can students get internship guidance?",
+    "answer": "Please contact your department or placement cell for internship guidance."
+},
+{
+    "question": "Who should I contact for student complaints?",
+    "answer": "You can contact the college administration or the appropriate student grievance office."
+},
+{
+    "question": "Is there a grievance redressal system?",
+    "answer": "Please contact the college administration for information about the student grievance redressal system."
+},
+{
+    "question": "How can I get more information about the college?",
+    "answer": "You can contact the college office or visit the official college website for more information."
+}
+]
